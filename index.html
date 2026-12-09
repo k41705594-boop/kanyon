@@ -3,272 +3,305 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Каньон — автосервис у метро Ботанический сад · ремонт, кузов, покраска</title>
-<meta name="description" content="Автосервис «Каньон» на Докукина, 16к4: ТО, кузовной ремонт и покраска, сварка, антикор, шиномонтаж, диагностика. Ежедневно 10:00–20:00. Онлайн-запись.">
+<title>Каньон — автосервис у метро Ботанический сад · кузов, покраска, ТО</title>
+<meta name="description" content="Автосервис «Каньон» на Докукина, 16к4с4: кузовной ремонт и покраска в своей камере, ТО, диагностика, сварка, антикор, шиномонтаж. Ежедневно 10:00–20:00.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2317191B'/%3E%3Cpath d='M12 4h8l-4 24h-8z' fill='%23F2C200'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fira+Sans+Extra+Condensed:wght@600;800&family=Golos+Text:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0c0c0d;--bg2:#151517;--line:#2a2a2e;--txt:#f2f2f0;--mut:#9a9a9f;--acc:#ffb800;--acc2:#ff8a00}
+:root{--g:#17191B;--a:#24272A;--seam:#2E3236;--b:#8E9398;--w:#E9EAE6;--y:#F2C200;--tape:#D8C893;--ink:#2A2C2E}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--txt);font:16px/1.55 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{background:var(--g);color:var(--w);font:17px/1.55 "Golos Text",system-ui,sans-serif;-webkit-font-smoothing:antialiased;font-variant-numeric:tabular-nums}
 img{display:block;max-width:100%}
-a{color:inherit;text-decoration:none}
-.w{max-width:1180px;margin:0 auto;padding:0 22px}
-h1,h2,h3,.disp{font-family:Oswald,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em;line-height:1.02}
-h2{font-size:clamp(34px,5vw,58px);margin-bottom:14px}
-.kick{color:var(--acc);font:700 13px/1 Manrope;letter-spacing:.18em;text-transform:uppercase;margin-bottom:14px;display:flex;align-items:center;gap:10px}
-.kick:before{content:"";width:26px;height:2px;background:var(--acc)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:56px;padding:0 28px;border-radius:4px;font-weight:800;font-size:16px;cursor:pointer;border:0;transition:.2s}
-.btn-y{background:var(--acc);color:#111}.btn-y:hover{background:#ffc933;transform:translateY(-1px)}
-.btn-o{border:1.5px solid #ffffff55;color:#fff}.btn-o:hover{border-color:#fff}
-/* header */
-header{position:fixed;inset:0 0 auto;z-index:50;transition:.25s}
-header.s{background:#0c0c0dee;backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.hd{display:flex;align-items:center;justify-content:space-between;height:72px}
-.logo{font:700 26px/1 Oswald;letter-spacing:.06em;display:flex;align-items:center;gap:10px}
-.logo i{width:12px;height:26px;background:var(--acc);transform:skewX(-14deg);display:block}
-.hd nav{display:flex;gap:28px;font-weight:600;font-size:15px;color:#ddd}
-.hd nav a:hover{color:var(--acc)}
-.hd .ph{font-weight:800;font-size:17px}
-.hd .btn{height:44px;padding:0 18px;font-size:14px}
-.hr{display:flex;align-items:center;gap:22px}
+a{color:inherit}
+.w{max-width:1240px;margin:0 auto;padding:0 28px}
+.H{font-family:"Fira Sans Extra Condensed",sans-serif;font-weight:800;text-transform:uppercase;line-height:.92;letter-spacing:-.005em}
+h2.H{font-size:clamp(44px,6.2vw,84px)}
+.ph{filter:saturate(.85) contrast(1.05)}
+a.u{text-decoration:underline;text-decoration-color:var(--y);text-decoration-thickness:2px;text-underline-offset:5px}
+a.u:hover{color:var(--y)}
+:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:58px;padding:0 30px;border-radius:2px;font:600 17px "Golos Text";text-decoration:none;cursor:pointer;border:0;transition:background .15s,color .15s}
+.btn-y{background:var(--y);color:var(--g)}.btn-y:hover{background:#ffd633}
+.btn-l{box-shadow:inset 0 0 0 1.5px var(--seam);color:var(--w)}.btn-l:hover{box-shadow:inset 0 0 0 1.5px var(--w)}
+.seam{border-top:1px solid var(--seam)}
+/* top bar */
+.top{display:flex;align-items:center;justify-content:space-between;height:78px;border-bottom:1px solid var(--seam)}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font:800 30px/1 "Fira Sans Extra Condensed";letter-spacing:.04em}
+.logo i{width:13px;height:30px;background:var(--y);transform:skewX(-14deg)}
+.top-r{display:flex;align-items:center;gap:34px;font-size:15px}
+.top-r .t{color:var(--b)}
+.top-r .tel{font-weight:600;font-size:18px;text-decoration:none;white-space:nowrap}
+.top nav{display:flex;gap:26px}
+.top nav a{text-decoration:none;color:var(--b)}.top nav a:hover{color:var(--w)}
 /* hero */
-.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:120px 0 56px;overflow:hidden}
-.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 60%;transform:scale(1.04)}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0c0c0de6 0%,#0c0c0d99 42%,#0c0c0d10 100%),linear-gradient(0deg,#0c0c0d 0%,transparent 40%)}
-.hero .w{position:relative;z-index:2;width:100%}
-.rate{display:inline-flex;align-items:center;gap:10px;background:#ffffff12;border:1px solid #ffffff22;padding:8px 14px;border-radius:40px;font-size:14px;font-weight:600;margin-bottom:26px}
-.rate b{color:var(--acc)}
-.hero h1{font-size:clamp(46px,8.4vw,112px);max-width:900px}
-.hero h1 em{font-style:normal;color:var(--acc)}
-.hero p.lead{font-size:clamp(17px,1.6vw,20px);color:#d6d6d6;max-width:560px;margin:22px 0 34px}
-.cta{display:flex;gap:14px;flex-wrap:wrap}
-.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:56px;border-radius:6px;overflow:hidden}
-.facts div{background:#0c0c0dd9;backdrop-filter:blur(6px);padding:20px 22px}
-.facts b{display:block;font:700 22px/1.1 Oswald;text-transform:uppercase;margin-bottom:4px}
-.facts span{color:var(--mut);font-size:14px}
-section{padding:110px 0}
-/* services */
-.sv-top{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:46px;flex-wrap:wrap}
-.sv-top p{color:var(--mut);max-width:420px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.card{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:30px 28px 28px;position:relative;transition:.25s;overflow:hidden}
-.card:hover{border-color:var(--acc);transform:translateY(-3px)}
-.card .n{font:700 14px Oswald;color:var(--acc);letter-spacing:.1em}
-.card h3{font-size:26px;margin:18px 0 10px}
-.card p{color:var(--mut);font-size:15px}
-.card a{display:inline-flex;margin-top:20px;font-weight:800;font-size:14px;color:var(--acc)}
-.card.big{grid-column:span 2;display:grid;grid-template-columns:1fr 1fr;padding:0}
-.card.big .t{padding:30px 28px}
-.card.big img{height:100%;width:100%;object-fit:cover;min-height:280px}
-/* why */
-.why{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.why-g{display:grid;grid-template-columns:1.05fr 1fr;gap:60px;align-items:center}
-.why-img{position:relative;border-radius:8px;overflow:hidden;aspect-ratio:4/5}
-.why-img img{width:100%;height:100%;object-fit:cover}
-.why-img .tag{position:absolute;left:18px;bottom:18px;background:var(--acc);color:#111;padding:14px 18px;border-radius:4px;font:700 18px/1.1 Oswald;text-transform:uppercase}
-.list{margin-top:30px;display:grid;gap:22px}
-.list div{display:grid;grid-template-columns:48px 1fr;gap:16px}
-.list i{width:48px;height:48px;border-radius:50%;border:1.5px solid var(--acc);display:grid;place-items:center;color:var(--acc);font:700 18px Oswald;font-style:normal}
-.list b{font-size:18px;display:block;margin-bottom:3px}
-.list span{color:var(--mut);font-size:15px}
+.hero{display:grid;grid-template-columns:5fr 7fr;gap:0;border-bottom:1px solid var(--seam)}
+.hero-t{padding:72px 48px 64px 0;display:flex;flex-direction:column;justify-content:space-between;gap:48px;border-right:1px solid var(--seam)}
+.eyebrow{color:var(--b);font-size:15px}
+.hero h1{font-size:clamp(64px,8.6vw,132px);margin:18px 0 26px}
+.hero p{font-size:19px;color:#C9CCC8;max-width:430px}
+.hero .cta{display:flex;flex-direction:column;gap:12px;max-width:340px}
+.hero-p{position:relative;padding:40px 0 40px 48px}
+.frame{position:relative;height:100%;min-height:560px;overflow:hidden}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 60%}
+.frame:after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px #ffffff14}
+.cap{position:absolute;right:0;bottom:12px;font-size:13px;color:var(--b)}
+/* work order */
+.order{position:absolute;left:0;bottom:84px;width:min(420px,80%);background:var(--w);color:var(--ink);padding:30px 28px 24px;box-shadow:0 30px 60px -20px #000c,0 2px 0 #0002;transform:rotate(-1.6deg);font-size:15px}
+.order:before{content:"";position:absolute;top:-14px;left:50%;width:120px;height:30px;margin-left:-60px;background:var(--tape);opacity:.92;transform:rotate(2deg);box-shadow:0 1px 2px #0003;clip-path:polygon(3% 0,100% 4%,97% 100%,0 96%)}
+.order .hd{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:6px}
+.order .hd b{font:800 22px/1 "Fira Sans Extra Condensed";letter-spacing:.03em}
+.order .hd span{font-size:12px;color:#6c6f72}
+.row{display:grid;grid-template-columns:1fr auto;gap:10px;padding:10px 0;border-bottom:1px dashed #b9bbb6;align-items:center}
+.row .ok{font-weight:600}
+.row .ok:after{content:"✓";margin-left:8px;color:#2f7d3a}
+.row.x .n{position:relative;color:#8a8c8e}
+.row.x .n:after{content:"";position:absolute;left:-3px;right:-3px;top:52%;height:3px;background:var(--y);transform-origin:left;transform:scaleX(0);animation:strike .5s ease-out forwards}
+.row.x:nth-of-type(4) .n:after{animation-delay:.6s}.row.x:nth-of-type(5) .n:after{animation-delay:1.05s}
+.row .why{font-size:13px;color:#6c6f72;font-style:italic}
+.order .ft{padding-top:12px;font-weight:600;font-size:14px}
+@keyframes strike{to{transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){.row.x .n:after{animation:none;transform:none}}
+/* road strip */
+.strip{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--seam)}
+.strip div{padding:26px 0 26px 28px;border-right:1px solid var(--seam);display:flex;align-items:baseline;gap:14px}
+.strip div:first-child{padding-left:0}.strip div:last-child{border-right:0}
+.strip b{font:800 44px/1 "Fira Sans Extra Condensed"}
+.strip span{color:var(--b);font-size:15px}
+section{padding:120px 0}
+.sh{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:end;margin-bottom:56px}
+.sh p{color:var(--b);max-width:520px}
+/* price list */
+.pl a.r{display:grid;grid-template-columns:330px 1fr auto;gap:32px;align-items:center;padding:26px 0 26px 22px;border-top:1px solid var(--seam);text-decoration:none;position:relative;transition:background .15s}
+.pl a.r:last-child{border-bottom:1px solid var(--seam)}
+.pl a.r:before{content:"";position:absolute;left:0;top:-1px;bottom:-1px;width:4px;background:var(--y);transform:scaleY(0);transition:transform .2s}
+.pl a.r:hover:before{transform:scaleY(1)}
+.pl a.r:hover{background:#1c1f21}
+.pl .nm{font:800 30px/1 "Fira Sans Extra Condensed";text-transform:uppercase}
+.pl .ds{color:var(--b)}
+.pl .go{font-weight:600;text-decoration:underline;text-decoration-color:var(--y);text-decoration-thickness:2px;text-underline-offset:5px;white-space:nowrap}
+.pl .feat{display:grid;grid-template-columns:330px 1fr 1fr;gap:32px;align-items:stretch;padding:0 0 0 22px}
+.pl .feat .tx{padding:30px 0;display:flex;flex-direction:column;gap:14px;justify-content:center}
+.pl .feat img{height:300px;width:100%;object-fit:cover;object-position:50% 70%}
+/* proof */
+.proof{background:var(--a)}
+.pr{display:grid;grid-template-columns:5fr 7fr;border-top:1px solid var(--seam)}
+.pr>div{padding:40px 0}
+.pr .th{padding-right:48px;border-right:1px solid var(--seam)}
+.pr .th b{display:block;font:800 36px/1 "Fira Sans Extra Condensed";text-transform:uppercase;margin-bottom:10px}
+.pr .th span{color:var(--b)}
+.pr blockquote{padding-left:48px;font-size:22px;line-height:1.45}
+.pr cite{display:block;margin-top:14px;font:normal 14px "Golos Text";color:var(--b)}
+.score{display:flex;align-items:flex-end;gap:22px;flex-wrap:wrap}
+.score b{font:800 120px/.8 "Fira Sans Extra Condensed";color:var(--y)}
+.score span{color:var(--b);font-size:15px;line-height:1.5}
 /* gallery */
-.gal{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:240px;gap:12px;margin-top:40px}
-.gal img{width:100%;height:100%;object-fit:cover;border-radius:6px;filter:saturate(.9);transition:.3s}
-.gal img:hover{filter:saturate(1.1)}
-.gal .a{grid-column:span 2;grid-row:span 2}
-/* reviews */
-.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
-.rv div{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:28px}
-.rv .st{color:var(--acc);letter-spacing:3px;margin-bottom:14px}
-.rv p{font-size:16px;color:#ddd}
-.rv small{display:block;margin-top:18px;color:var(--mut)}
-.rv-top{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:20px}
-.score{display:flex;align-items:center;gap:16px}
-.score b{font:700 64px/1 Oswald;color:var(--acc)}
-.score span{color:var(--mut);font-size:14px;line-height:1.4}
+.gal{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}
+.gal figure{margin:0}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal figcaption{font-size:13px;color:var(--b);margin-top:10px}
+.gal .a{grid-column:span 7}.gal .a img{height:460px}
+.gal .b{grid-column:span 5}.gal .b img{height:460px}
+.gal .c{grid-column:span 4}.gal .c img{height:300px}
 /* booking */
-.book{position:relative;overflow:hidden}
-.book-g{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
-.book-g>div>p{color:var(--mut);margin-bottom:26px}
-.steps{display:grid;gap:14px}
-.steps div{display:flex;gap:14px;align-items:center;font-weight:600}
-.steps b{font:700 16px Oswald;color:#111;background:var(--acc);width:34px;height:34px;border-radius:4px;display:grid;place-items:center;flex:none}
-form{background:var(--bg2);border:1px solid var(--line);border-radius:10px;padding:32px;display:grid;gap:14px}
-form h3{font-size:28px;margin-bottom:4px}
-label{display:grid;gap:6px;font-size:13px;font-weight:600;color:var(--mut)}
-input,select{height:52px;background:#0c0c0d;border:1px solid var(--line);border-radius:4px;color:#fff;font:16px Manrope;padding:0 14px;outline:none;width:100%}
-input:focus,select:focus{border-color:var(--acc)}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bk{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:start}
+.steps{margin-top:34px;border-top:1px solid var(--seam)}
+.steps div{display:grid;grid-template-columns:44px 1fr;padding:18px 0;border-bottom:1px solid var(--seam)}
+.steps b{font:800 26px/1.1 "Fira Sans Extra Condensed";color:var(--y)}
+form{background:var(--w);color:var(--ink);padding:36px;display:grid;gap:18px;border-radius:2px}
+form .fh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:12px}
+form .fh b{font:800 28px/1 "Fira Sans Extra Condensed";text-transform:uppercase}
+form .fh span{font-size:13px;color:#6c6f72}
+.lb{font-size:13px;font-weight:600;color:#55585b;margin-bottom:8px;display:block}
+.cells{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #b9bbb6;border-left:1px solid #b9bbb6}
+.cells label{border-right:1px solid #b9bbb6;border-bottom:1px solid #b9bbb6;cursor:pointer}
+.cells input{position:absolute;opacity:0;pointer-events:none}
+.cells span{display:block;padding:13px 12px;font-size:15px}
+.cells input:checked+span{background:var(--ink);color:var(--w)}
+.cells input:checked+span:before{content:"■ ";color:var(--y)}
+.cells input:focus-visible+span{outline:3px solid var(--y);outline-offset:-3px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.fl{display:block}
+.fl input{width:100%;height:52px;border:0;border-bottom:1.5px solid #9a9c98;background:transparent;font:17px "Golos Text";color:var(--ink);padding:0 2px;outline:none;border-radius:0}
+.fl input:focus{border-bottom-color:var(--ink)}
 form .btn{width:100%;margin-top:6px}
-form small{color:var(--mut);font-size:12px;text-align:center}
-.chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips label{display:block}
-.chips input{display:none}
-.chips span{display:block;padding:10px 14px;border:1px solid var(--line);border-radius:30px;font-size:14px;color:#ddd;cursor:pointer;transition:.15s}
-.chips input:checked+span{background:var(--acc);border-color:var(--acc);color:#111;font-weight:800}
+form small{font-size:13px;color:#6c6f72;text-align:center}
 /* contacts */
-.ct{display:grid;grid-template-columns:1fr 1.4fr;gap:0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
-.ct-i{padding:40px;background:var(--bg2);display:grid;gap:26px;align-content:start}
-.ct-i small{color:var(--mut);font-size:13px;text-transform:uppercase;letter-spacing:.12em;font-weight:700}
-.ct-i b{display:block;font-size:20px;margin-top:6px}
-.ct-map{position:relative;display:block;min-height:420px}
-.ct-map img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.55)}
-.ct-map .btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
-@media(max-width:620px){.ct-map{min-height:260px}}
-footer{padding:40px 0 110px;color:var(--mut);font-size:13px;border-top:1px solid var(--line);margin-top:110px}
-.ft{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-.fab{position:fixed;right:18px;bottom:18px;z-index:60;display:none}
-.rev{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
-.rev.on{opacity:1;transform:none}
-@media(max-width:960px){
- .hd nav,.hd .ph{display:none}
- .facts{grid-template-columns:1fr 1fr}
- .grid{grid-template-columns:1fr 1fr}.card.big{grid-column:span 2}
- .why-g,.book-g,.ct{grid-template-columns:1fr}
- .why-img{aspect-ratio:4/3}
- .rv{grid-template-columns:1fr}
- .gal{grid-template-columns:1fr 1fr;grid-auto-rows:180px}
+.ct{display:grid;grid-template-columns:5fr 7fr;border-top:1px solid var(--seam);border-bottom:1px solid var(--seam)}
+.ct-i{padding:44px 48px 44px 0;border-right:1px solid var(--seam);display:grid;gap:28px;align-content:start}
+.ct-i small{display:block;color:var(--b);font-size:14px;margin-bottom:4px}
+.ct-i b{font-size:22px;font-weight:600}
+.map{position:relative;display:block;min-height:440px;overflow:hidden}
+.map img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.map .pin{position:absolute;left:50%;top:50%;transform:translate(-50%,-100%);background:var(--y);color:var(--g);font:800 18px/1 "Fira Sans Extra Condensed";padding:10px 14px;letter-spacing:.04em;white-space:nowrap}
+.map .pin:after{content:"";position:absolute;left:50%;bottom:-10px;margin-left:-8px;border:8px solid transparent;border-top-color:var(--y);border-bottom:0}
+.map .go{position:absolute;right:20px;bottom:20px}
+footer{padding:34px 0 120px;color:var(--b);font-size:14px}
+.fte{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.dock{display:none}
+@media(max-width:1000px){
+ .top nav,.top-r .t{display:none}
+ .hero,.sh,.pr,.bk,.ct{grid-template-columns:1fr}
+ .hero-t{padding:48px 0 36px;border-right:0}
+ .hero-p{padding:0 0 40px}
+ .frame{min-height:460px}
+ .order{left:16px;bottom:40px}
+ .pr .th{border-right:0;padding-right:0;padding-bottom:0}.pr blockquote{padding-left:0;padding-top:18px}
+ .pl a.r{grid-template-columns:1fr;gap:6px}
+ .pl .feat{grid-template-columns:1fr;gap:0}
+ .gal .a,.gal .b{grid-column:span 12}.gal .c{grid-column:span 6}
+ .ct-i{border-right:0;padding-right:0}
 }
 @media(max-width:620px){
- section{padding:80px 0}
- .hd .btn{display:none}
- .grid{grid-template-columns:1fr}.card.big{grid-column:auto;grid-template-columns:1fr}
- .card.big img{min-height:220px}
- .cta .btn{width:100%}
+ .w{padding:0 18px}
+ .top{height:64px}.logo{font-size:26px}
+ .top-r .tel{font-size:16px}
+ section{padding:84px 0}
+ .hero h1{font-size:64px}
+ .hero .cta{max-width:none}
+ .frame{min-height:400px}
+ .order{width:calc(100% - 32px);font-size:14px;padding:26px 20px 18px}
+ .strip{grid-template-columns:1fr}
+ .strip div{padding:18px 0;border-right:0;border-bottom:1px solid var(--seam)}.strip div:last-child{border-bottom:0}
+ .strip b{font-size:36px}
+ .pl .nm{font-size:26px}
+ .gal img{height:240px!important}.gal .c{grid-column:span 12}
+ .cells{grid-template-columns:1fr 1fr}
  .two{grid-template-columns:1fr}
- .fab{display:flex;left:14px;right:14px;bottom:14px}
- .fab .btn{width:100%;box-shadow:0 10px 30px #0008}
- form{padding:24px}
- .ct-i{padding:28px}
+ form{padding:24px 20px}
+ .pr blockquote{font-size:19px}
+ .score b{font-size:96px}
+ .map{min-height:300px}
+ .dock{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:50;border-top:1px solid var(--seam);padding-bottom:env(safe-area-inset-bottom)}
+ .dock a{height:60px;display:flex;align-items:center;justify-content:center;font-weight:600;text-decoration:none}
+ .dock a:first-child{background:var(--g);color:var(--w)}
+ .dock a:last-child{background:var(--y);color:var(--g)}
 }
 </style>
 </head>
 <body>
 
-<header id="hd"><div class="w hd">
+<div class="w top">
  <a href="#" class="logo"><i></i>КАНЬОН</a>
- <nav><a href="#services">Услуги</a><a href="#why">Почему мы</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a></nav>
- <div class="hr"><a class="ph" href="tel:+79164325757">+7 916 432-57-57</a><a class="btn btn-y" href="#book">Записаться</a></div>
-</div></header>
+ <nav><a href="#uslugi">Услуги</a><a href="#otzyvy">Отзывы</a><a href="#zapis">Запись</a><a href="#kontakty">Контакты</a></nav>
+ <div class="top-r"><span class="t">Ежедневно 10:00–20:00</span><a class="tel" href="tel:+79164325757">+7&nbsp;916&nbsp;432-57-57</a></div>
+</div>
 
-<section class="hero">
- <img src="img/hero.jpg" alt="Автомобиль в покрасочной камере автосервиса Каньон">
- <div class="w">
-  <div class="rate"><b>★ 4,5</b> на Яндекс Картах · 66 оценок</div>
-  <h1>Ремонт, кузов<br>и покраска <em>без&nbsp;лишнего</em></h1>
-  <p class="lead">Автосервис у метро Ботанический сад. Честная диагностика, ремонт только того, что действительно нужно, и гарантия на работы.</p>
-  <div class="cta"><a class="btn btn-y" href="#book">Записаться онлайн →</a><a class="btn btn-o" href="tel:+79164325757">Позвонить</a></div>
-  <div class="facts">
-   <div><b>Ежедневно</b><span>с 10:00 до 20:00</span></div>
-   <div><b>960 м</b><span>от м. Ботанический сад</span></div>
-   <div><b>Гарантия</b><span>на все работы</span></div>
-   <div><b>Парковка</b><span>и Wi-Fi, пока ждёте</span></div>
+<div class="w">
+ <div class="hero">
+  <div class="hero-t">
+   <div>
+    <div class="eyebrow">Автосервис у метро Ботанический&nbsp;сад</div>
+    <h1 class="H">Чиним<br>без&nbsp;лишнего</h1>
+    <p>Кузов и&nbsp;покраска в&nbsp;своей камере, ТО, диагностика, сварка. Скажем, что нужно сделать срочно, а&nbsp;что может подождать.</p>
+   </div>
+   <div class="cta">
+    <a class="btn btn-y" href="#zapis">Записаться на&nbsp;ремонт</a>
+    <a class="btn btn-l" href="tel:+79164325757">Позвонить</a>
+   </div>
+  </div>
+  <div class="hero-p">
+   <div class="frame"><img class="ph" src="img/hero.jpg" alt="Mercedes в покрасочной камере автосервиса «Каньон»"></div>
+   <div class="order" aria-label="Пример заказ-наряда">
+    <div class="hd"><b>ЗАКАЗ-НАРЯД</b><span>пример</span></div>
+    <div class="row"><span class="ok">Диагностика ходовой</span></div>
+    <div class="row"><span class="ok">Замена масла и&nbsp;фильтров</span></div>
+    <div class="row x"><span class="n">Замена тормозных дисков</span><span class="why">ещё походят</span></div>
+    <div class="row x"><span class="n">Промывка инжектора</span><span class="why">не&nbsp;нужна</span></div>
+    <div class="ft">Делаем только то, что нужно машине.</div>
+   </div>
   </div>
  </div>
-</section>
+ <div class="strip">
+  <div><b>4,5</b><span>66 оценок на&nbsp;Яндекс Картах</span></div>
+  <div><b>10:00–20:00</b><span>без выходных</span></div>
+  <div><b>960&nbsp;м</b><span>от&nbsp;м.&nbsp;Ботанический сад</span></div>
+ </div>
+</div>
 
-<section id="services"><div class="w">
- <div class="sv-top rev"><div><div class="kick">Услуги</div><h2>Что делаем</h2></div><p>Обслуживаем бензиновые и дизельные автомобили. Стоимость называем заранее — после осмотра, без сюрпризов в конце.</p></div>
- <div class="grid">
-  <div class="card big rev"><div class="t"><div class="n">01</div><h3>Кузовной ремонт и покраска</h3><p>Своя покрасочная камера. Восстановим геометрию, уберём вмятины и сколы, подберём цвет в тон заводскому.</p><a href="#book" data-s="Кузов и покраска">Записаться →</a></div><img src="img/g-mustang.jpg" alt="Покрасочная камера" loading="lazy"></div>
-  <div class="card rev"><div class="n">02</div><h3>ТО и обслуживание</h3><p>Масло, фильтры, тормоза, ходовая. Быстро и по регламенту производителя.</p><a href="#book" data-s="ТО">Записаться →</a></div>
-  <div class="card rev"><div class="n">03</div><h3>Диагностика</h3><p>Компьютерная и выездная диагностика. Скажем, что срочно, а что может подождать.</p><a href="#book" data-s="Диагностика">Записаться →</a></div>
-  <div class="card rev"><div class="n">04</div><h3>Сварка и антикор</h3><p>Сварочные работы любой сложности и антикоррозийная обработка перед зимой.</p><a href="#book" data-s="Сварка / антикор">Записаться →</a></div>
-  <div class="card rev"><div class="n">05</div><h3>Шиномонтаж</h3><p>Сезонная переобувка, балансировка, ремонт проколов.</p><a href="#book" data-s="Шиномонтаж">Записаться →</a></div>
-  <div class="card rev"><div class="n">06</div><h3>Дизель и чип-тюнинг</h3><p>Ремонт дизельных двигателей и настройка электроники.</p><a href="#book" data-s="Дизель / чип-тюнинг">Записаться →</a></div>
-  <div class="card rev"><div class="n">07</div><h3>Запчасти</h3><p>Подберём и привезём нужные запчасти — вам не придётся искать самим.</p><a href="#book" data-s="Запчасти">Узнать →</a></div>
+<section id="uslugi"><div class="w">
+ <div class="sh"><h2 class="H">Услуги</h2><p>Бензин и&nbsp;дизель. Стоимость называем после осмотра и&nbsp;до&nbsp;начала работ.</p></div>
+ <div class="pl">
+  <div class="feat" style="border-top:1px solid var(--seam)">
+   <div class="tx"><div class="nm">Кузов и&nbsp;покраска</div><div class="ds">Своя покрасочная камера. Геометрия, вмятины, сколы, подбор цвета.</div><a class="go" href="#zapis" data-s="Кузов и покраска">Записаться</a></div>
+   <img class="ph" src="img/g-mustang.jpg" alt="Mustang в покрасочной камере" loading="lazy">
+   <img class="ph" src="img/g-kuzov.jpg" alt="Кузовной ремонт Volkswagen" loading="lazy">
+  </div>
+  <a class="r" href="#zapis" data-s="ТО"><span class="nm">ТО</span><span class="ds">Масло, фильтры, тормоза, ходовая.</span><span class="go">Записаться</span></a>
+  <a class="r" href="#zapis" data-s="Диагностика"><span class="nm">Диагностика</span><span class="ds">В&nbsp;сервисе или с&nbsp;выездом. Скажем, что срочно, а&nbsp;что подождёт.</span><span class="go">Записаться</span></a>
+  <a class="r" href="#zapis" data-s="Сварка / антикор"><span class="nm">Сварка и&nbsp;антикор</span><span class="ds">Сварочные работы и&nbsp;антикоррозийная обработка.</span><span class="go">Записаться</span></a>
+  <a class="r" href="#zapis" data-s="Шиномонтаж"><span class="nm">Шиномонтаж</span><span class="ds">Переобувка, балансировка, ремонт проколов.</span><span class="go">Записаться</span></a>
+  <a class="r" href="#zapis" data-s="Дизель / чип-тюнинг"><span class="nm">Дизель и&nbsp;чип-тюнинг</span><span class="ds">Ремонт дизельных моторов, настройка электроники.</span><span class="go">Записаться</span></a>
+  <a class="r" href="#zapis" data-s="Запчасти"><span class="nm">Запчасти</span><span class="ds">Подберём, привезём и&nbsp;поставим&nbsp;— искать самим не&nbsp;нужно.</span><span class="go">Узнать</span></a>
  </div>
 </div></section>
 
-<section class="why" id="why"><div class="w why-g">
- <div class="why-img rev"><img src="img/g-master.jpg" alt="Мастер автосервиса Каньон за работой" loading="lazy"><div class="tag">Клиенты ездят<br>к нам годами</div></div>
- <div class="rev">
-  <div class="kick">Почему Каньон</div>
-  <h2>Чиним честно</h2>
-  <div class="list">
-   <div><i>1</i><p><b>Лишнего не навязываем</b><span>Делаем то, что нужно машине, а не то, что выгодно сервису.</span></p></div>
-   <div><i>2</i><p><b>Цена — до начала работ</b><span>Сначала диагностика и понятная смета, потом ремонт.</span></p></div>
-   <div><i>3</i><p><b>Запчасти найдём сами</b><span>Подберём, привезём и поставим — вам не нужно ездить по магазинам.</span></p></div>
-   <div><i>4</i><p><b>Гарантия на работы</b><span>Если что-то пойдёт не так — исправим.</span></p></div>
-  </div>
- </div>
+<section class="proof" id="otzyvy"><div class="w">
+ <div class="sh"><h2 class="H">Что говорят<br>клиенты</h2><div class="score"><b>4,5</b><span>66 оценок на&nbsp;Яндекс Картах<br><a class="u" href="https://yandex.ru/maps/org/1375039950/reviews/" target="_blank" rel="noopener">Все отзывы</a></span></div></div>
+ <div class="pr"><div class="th"><b>Лишнего не&nbsp;навязывают</b><span>Чиним то, что нужно машине, а&nbsp;не&nbsp;то, что выгодно сервису.</span></div><blockquote>«Толковые мастера, лишнего не&nbsp;предлагают чинить, обслуживаюсь уже несколько лет. Всегда быстро и&nbsp;качественно».<cite>Отзыв на&nbsp;Яндекс Картах · клиенты ездят к&nbsp;нам годами</cite></blockquote></div>
+ <div class="pr"><div class="th"><b>Честные цены</b><span>Сначала диагностика и&nbsp;понятная смета, потом ремонт.</span></div><blockquote>«Хороший сервис, умеренные цены, без каких-либо понтов и&nbsp;гламуров. Нормальная диагностика».<cite>Отзыв на&nbsp;Яндекс Картах</cite></blockquote></div>
+ <div class="pr"><div class="th"><b>Запчасти найдём сами</b><span>Не&nbsp;нужно ездить по&nbsp;магазинам.</span></div><blockquote>«При необходимости найдут запчасти, привезут».<cite>Отзыв на&nbsp;Яндекс Картах</cite></blockquote></div>
 </div></section>
 
 <section><div class="w">
- <div class="rev"><div class="kick">Наш сервис</div><h2>Как мы работаем</h2></div>
- <div class="gal rev">
-  <img class="a" src="img/g-ceh.jpg" alt="Цех с подъёмниками" loading="lazy">
-  <img src="img/g-infiniti.jpg" alt="Infiniti на подъёмнике" loading="lazy">
-  <img src="img/g-chrysler.jpg" alt="Ремонт Chrysler" loading="lazy">
-  <img src="img/g-kuzov.jpg" alt="Кузовной ремонт Volkswagen" loading="lazy">
-  <img src="img/g-toyota.jpg" alt="Toyota Land Cruiser в боксе" loading="lazy">
+ <div class="sh"><h2 class="H">Цех и&nbsp;камера</h2><p>Подъёмники, покрасочная камера, парковка и&nbsp;Wi-Fi, пока ждёте.</p></div>
+ <div class="gal">
+  <figure class="a"><img class="ph" src="img/g-ceh.jpg" alt="Цех с подъёмниками" loading="lazy"><figcaption>Цех с&nbsp;подъёмниками</figcaption></figure>
+  <figure class="b"><img class="ph" src="img/g-master.jpg" alt="Мастер в покрасочной камере" loading="lazy"><figcaption>Покрасочная камера</figcaption></figure>
+  <figure class="c"><img class="ph" src="img/g-infiniti.jpg" alt="Infiniti на подъёмнике" loading="lazy"><figcaption>Ремонт ходовой</figcaption></figure>
+  <figure class="c"><img class="ph" src="img/g-chrysler.jpg" alt="Chrysler на подъёмнике" loading="lazy"><figcaption>Двигатель</figcaption></figure>
+  <figure class="c"><img class="ph" src="img/g-toyota.jpg" alt="Land Cruiser в камере" loading="lazy"><figcaption>Подготовка к&nbsp;покраске</figcaption></figure>
  </div>
 </div></section>
 
-<section id="reviews" style="padding-top:0"><div class="w">
- <div class="rv-top rev"><div><div class="kick">Отзывы</div><h2>Что говорят клиенты</h2></div><div class="score"><b>4,5</b><span>★★★★★<br>66 оценок на Яндекс Картах</span></div></div>
- <div class="rv">
-  <div class="rev"><div class="st">★★★★★</div><p>«Хороший сервис, умеренные цены, без каких-либо понтов и гламура. Нормальная диагностика, при необходимости найдут запчасти, привезут».</p><small>Отзыв с Яндекс Карт</small></div>
-  <div class="rev"><div class="st">★★★★★</div><p>«Толковые мастера, лишнего не предлагают чинить, обслуживаюсь уже несколько лет. Всегда быстро и качественно. Рекомендую!»</p><small>Отзыв с Яндекс Карт</small></div>
-  <div class="rev"><div class="st">★★★★★</div><p>«Огромное спасибо автосервису и его мастерам!» — Skoda Octavia, ехал из Петербурга в Кисловодск.</p><small>Отзыв с Яндекс Карт</small></div>
- </div>
-</div></section>
-
-<section class="book" id="book" style="padding-top:0"><div class="w book-g">
- <div class="rev">
-  <div class="kick">Онлайн-запись</div>
-  <h2>Запишитесь<br>за 30 секунд</h2>
-  <p>Оставьте заявку в любое время — даже ночью. Мастер перезвонит, уточнит детали и подберёт удобное время.</p>
+<section id="zapis" style="padding-top:0"><div class="w bk">
+ <div>
+  <h2 class="H">Записаться на&nbsp;ремонт</h2>
   <div class="steps">
-   <div><b>1</b>Выберите услугу и удобный день</div>
-   <div><b>2</b>Мастер перезвонит и назовёт примерную стоимость</div>
-   <div><b>3</b>Приезжаете — машину берут в работу без очереди</div>
+   <div><b>1</b><span>Выберите работу и&nbsp;удобный день</span></div>
+   <div><b>2</b><span>Мастер перезвонит и&nbsp;сориентирует по&nbsp;цене</span></div>
+   <div><b>3</b><span>Приезжаете в&nbsp;назначенное время</span></div>
   </div>
  </div>
- <form id="f" class="rev">
-  <h3>Заявка на ремонт</h3>
-  <label>Что нужно сделать</label>
-  <div class="chips" id="chips">
-   <label><input type="radio" name="s" value="ТО" checked><span>ТО</span></label>
-   <label><input type="radio" name="s" value="Диагностика"><span>Диагностика</span></label>
-   <label><input type="radio" name="s" value="Кузов и покраска"><span>Кузов и покраска</span></label>
-   <label><input type="radio" name="s" value="Шиномонтаж"><span>Шиномонтаж</span></label>
-   <label><input type="radio" name="s" value="Сварка / антикор"><span>Сварка / антикор</span></label>
-   <label><input type="radio" name="s" value="Другое"><span>Другое</span></label>
+ <form id="f">
+  <div class="fh"><b>Заявка</b><span>придёт мастеру в&nbsp;WhatsApp</span></div>
+  <div><span class="lb">Что нужно сделать</span>
+   <div class="cells" id="cells">
+    <label><input type="radio" name="s" value="ТО" checked><span>ТО</span></label>
+    <label><input type="radio" name="s" value="Диагностика"><span>Диагностика</span></label>
+    <label><input type="radio" name="s" value="Кузов и покраска"><span>Кузов, покраска</span></label>
+    <label><input type="radio" name="s" value="Шиномонтаж"><span>Шиномонтаж</span></label>
+    <label><input type="radio" name="s" value="Сварка / антикор"><span>Сварка, антикор</span></label>
+    <label><input type="radio" name="s" value="Другое"><span>Другое</span></label>
+   </div>
   </div>
-  <div class="two"><label>Имя<input name="n" required placeholder="Как к вам обращаться"></label><label>Телефон<input name="p" type="tel" required placeholder="+7 ___ ___-__-__"></label></div>
-  <div class="two"><label>Марка и модель<input name="c" placeholder="Например, Kia Rio"></label><label>Удобный день<input name="d" type="date"></label></div>
-  <button class="btn btn-y">Отправить заявку →</button>
-  <small>Заявка придёт мастеру в WhatsApp</small>
+  <div class="two"><label class="fl"><span class="lb">Имя</span><input name="n" required autocomplete="name"></label><label class="fl"><span class="lb">Телефон</span><input name="p" type="tel" required autocomplete="tel" placeholder="+7"></label></div>
+  <div class="two"><label class="fl"><span class="lb">Марка и&nbsp;модель</span><input name="c" placeholder="Kia Rio"></label><label class="fl"><span class="lb">Удобный день</span><input name="d" type="date"></label></div>
+  <button class="btn btn-y" style="background:var(--g);color:var(--w)">Отправить заявку в&nbsp;WhatsApp</button>
+  <small>или позвоните: <a class="u" href="tel:+79164325757">+7&nbsp;916&nbsp;432-57-57</a></small>
  </form>
 </div></section>
 
-<section id="contacts" style="padding-top:0"><div class="w">
- <div class="rev" style="margin-bottom:40px"><div class="kick">Контакты</div><h2>Как нас найти</h2></div>
- <div class="ct rev">
+<section id="kontakty" style="padding-top:0"><div class="w">
+ <div class="ct">
   <div class="ct-i">
-   <div><small>Адрес</small><b>ул. Докукина, 16, корп. 4, стр. 4</b><span style="color:var(--mut)">960 м от м. Ботанический сад</span></div>
+   <div><small>Адрес</small><b>Москва, ул.&nbsp;Докукина, 16, корп.&nbsp;4, стр.&nbsp;4</b></div>
+   <div><small>Метро</small><b>Ботанический сад, 960&nbsp;м</b></div>
    <div><small>Режим работы</small><b>Ежедневно, 10:00–20:00</b></div>
-   <div><small>Телефон</small><b><a href="tel:+79164325757">+7 916 432-57-57</a></b></div>
-   <a class="btn btn-y" href="#book">Записаться онлайн</a>
+   <div><small>Телефон</small><b><a href="tel:+79164325757" style="text-decoration:none">+7&nbsp;916&nbsp;432-57-57</a></b></div>
   </div>
-  <a class="ct-map" href="https://yandex.ru/maps/org/1375039950/" target="_blank" rel="noopener"><img src="img/g-ceh.jpg" alt="Цех автосервиса Каньон" loading="lazy"><span class="btn btn-y">Построить маршрут →</span></a>
+  <a class="map" href="https://yandex.ru/maps/org/1375039950/" target="_blank" rel="noopener" aria-label="Открыть Каньон в Яндекс Картах"><img src="img/map.jpg" alt="Карта: ул. Докукина, 16к4с4" loading="lazy"><span class="pin">КАНЬОН</span><span class="btn btn-y go">Построить маршрут в&nbsp;Яндекс Картах</span></a>
  </div>
 </div></section>
 
-<footer><div class="w ft"><span>© Каньон, автосервис · Москва, ул. Докукина, 16к4с4</span><span>Демо-версия сайта · сделано в BLINK</span></div></footer>
+<footer><div class="w fte"><span>Каньон, автосервис · Москва, Докукина, 16к4с4</span><span>Демо-версия сайта · BLINK</span></div></footer>
 
-<div class="fab"><a class="btn btn-y" href="#book">Записаться онлайн</a></div>
+<nav class="dock"><a href="tel:+79164325757">Позвонить</a><a href="https://wa.me/79164325757">WhatsApp</a></nav>
 
 <script>
-const hd=document.getElementById('hd');addEventListener('scroll',()=>hd.classList.toggle('s',scrollY>40),{passive:true});
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}}),{threshold:.12});
-document.querySelectorAll('.rev').forEach(el=>io.observe(el));
-document.querySelectorAll('[data-s]').forEach(a=>a.addEventListener('click',()=>{const r=[...document.querySelectorAll('#chips input')].find(i=>i.value===a.dataset.s);(r||document.querySelector('#chips input[value="Другое"]')).checked=true}));
+document.querySelectorAll('[data-s]').forEach(a=>a.addEventListener('click',()=>{const r=[...document.querySelectorAll('#cells input')].find(i=>i.value===a.dataset.s);(r||document.querySelector('#cells input[value="Другое"]')).checked=true}));
 document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();const f=e.target;
- const t='Здравствуйте! Заявка с сайта.\nУслуга: '+f.s.value+'\nИмя: '+f.n.value+'\nТелефон: '+f.p.value+(f.c.value?'\nАвто: '+f.c.value:'')+(f.d.value?'\nДень: '+f.d.value.split('-').reverse().join('.'):'');
+ const t='Здравствуйте! Заявка с сайта.\nРабота: '+f.s.value+'\nИмя: '+f.n.value+'\nТелефон: '+f.p.value+(f.c.value?'\nАвто: '+f.c.value:'')+(f.d.value?'\nДень: '+f.d.value.split('-').reverse().join('.'):'');
  open('https://wa.me/79164325757?text='+encodeURIComponent(t),'_blank')});
 </script>
 </body>
