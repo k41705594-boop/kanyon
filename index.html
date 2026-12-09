@@ -43,11 +43,11 @@ a.u:hover{color:var(--y)}
 .hero .cta{display:flex;flex-direction:column;gap:12px;max-width:340px}
 .hero-p{position:relative;padding:40px 0 40px 48px}
 .frame{position:relative;height:100%;min-height:560px;overflow:hidden}
-.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:62% 60%}
+.frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:85% 88%}
 .frame:after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1px #ffffff14}
 .cap{position:absolute;right:0;bottom:12px;font-size:13px;color:var(--b)}
 /* work order */
-.order{position:absolute;left:0;bottom:84px;width:min(420px,80%);background:var(--w);color:var(--ink);padding:30px 28px 24px;box-shadow:0 30px 60px -20px #000c,0 2px 0 #0002;transform:rotate(-1.6deg);font-size:15px}
+.order{position:absolute;left:0;top:84px;width:min(420px,80%);background:var(--w);color:var(--ink);padding:30px 28px 24px;box-shadow:0 30px 60px -20px #000c,0 2px 0 #0002;transform:rotate(-1.6deg);font-size:15px}
 .order:before{content:"";position:absolute;top:-14px;left:50%;width:120px;height:30px;margin-left:-60px;background:var(--tape);opacity:.92;transform:rotate(2deg);box-shadow:0 1px 2px #0003;clip-path:polygon(3% 0,100% 4%,97% 100%,0 96%)}
 .order .hd{display:flex;justify-content:space-between;align-items:baseline;border-bottom:2px solid var(--ink);padding-bottom:10px;margin-bottom:6px}
 .order .hd b{font:800 22px/1 "Fira Sans Extra Condensed";letter-spacing:.03em}
@@ -55,13 +55,12 @@ a.u:hover{color:var(--y)}
 .row{display:grid;grid-template-columns:1fr auto;gap:10px;padding:10px 0;border-bottom:1px dashed #b9bbb6;align-items:center}
 .row .ok{font-weight:600}
 .row .ok:after{content:"✓";margin-left:8px;color:#2f7d3a}
-.row.x .n{position:relative;color:#8a8c8e}
-.row.x .n:after{content:"";position:absolute;left:-3px;right:-3px;top:52%;height:3px;background:var(--y);transform-origin:left;transform:scaleX(0);animation:strike .5s ease-out forwards}
-.row.x:nth-of-type(4) .n:after{animation-delay:.6s}.row.x:nth-of-type(5) .n:after{animation-delay:1.05s}
+.row.x .n{color:#8a8c8e;background:linear-gradient(var(--y),var(--y)) 0 58%/0% 3px no-repeat;-webkit-box-decoration-break:clone;box-decoration-break:clone;animation:strike .5s ease-out .6s forwards}
+.row.x:nth-of-type(5) .n{animation-delay:1.05s}
 .row .why{font-size:13px;color:#6c6f72;font-style:italic}
 .order .ft{padding-top:12px;font-weight:600;font-size:14px}
-@keyframes strike{to{transform:scaleX(1)}}
-@media(prefers-reduced-motion:reduce){.row.x .n:after{animation:none;transform:none}}
+@keyframes strike{to{background-size:100% 3px}}
+@media(prefers-reduced-motion:reduce){.row.x .n{animation:none;background-size:100% 3px}}
 /* road strip */
 .strip{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--seam)}
 .strip div{padding:26px 0 26px 28px;border-right:1px solid var(--seam);display:flex;align-items:baseline;gap:14px}
@@ -145,7 +144,7 @@ footer{padding:34px 0 120px;color:var(--b);font-size:14px}
  .hero-t{padding:48px 0 36px;border-right:0}
  .hero-p{padding:0 0 40px}
  .frame{min-height:460px}
- .order{left:16px;bottom:40px}
+ .order{left:16px;top:auto;bottom:40px}
  .pr .th{border-right:0;padding-right:0;padding-bottom:0}.pr blockquote{padding-left:0;padding-top:18px}
  .pl a.r{grid-template-columns:1fr;gap:6px}
  .pl .feat{grid-template-columns:1fr;gap:0}
@@ -159,8 +158,15 @@ footer{padding:34px 0 120px;color:var(--b);font-size:14px}
  section{padding:84px 0}
  .hero h1{font-size:64px}
  .hero .cta{max-width:none}
- .frame{min-height:400px}
- .order{width:calc(100% - 32px);font-size:14px;padding:26px 20px 18px}
+ .frame{min-height:0;height:auto;aspect-ratio:4/3}
+ .frame img{object-position:80% 85%}
+ .hero-p{padding-bottom:48px}
+ .order{position:relative;left:auto;top:auto;bottom:auto;width:auto;margin:-56px 14px 0;font-size:14px;padding:26px 20px 18px;transform:rotate(-1.2deg)}
+ .pl a.r{padding-left:0}.pl a.r:before{display:none}
+ .pl .feat{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:0}
+ .pl .feat .tx{grid-column:1/-1;padding:26px 0 8px}
+ .pl .feat img{height:170px}
+ .pl .feat{padding-bottom:26px}
  .strip{grid-template-columns:1fr}
  .strip div{padding:18px 0;border-right:0;border-bottom:1px solid var(--seam)}.strip div:last-child{border-bottom:0}
  .strip b{font-size:36px}
@@ -172,6 +178,8 @@ footer{padding:34px 0 120px;color:var(--b);font-size:14px}
  .pr blockquote{font-size:19px}
  .score b{font-size:96px}
  .map{min-height:300px}
+ .map .go{left:14px;right:14px;bottom:14px;height:52px;padding:0 12px;font-size:15px}
+ .row{grid-template-columns:1fr}.row .why{margin-top:-6px}
  .dock{display:grid;grid-template-columns:1fr 1fr;position:fixed;left:0;right:0;bottom:0;z-index:50;border-top:1px solid var(--seam);padding-bottom:env(safe-area-inset-bottom)}
  .dock a{height:60px;display:flex;align-items:center;justify-content:center;font-weight:600;text-decoration:none}
  .dock a:first-child{background:var(--g);color:var(--w)}
@@ -206,7 +214,7 @@ footer{padding:34px 0 120px;color:var(--b);font-size:14px}
     <div class="hd"><b>ЗАКАЗ-НАРЯД</b><span>пример</span></div>
     <div class="row"><span class="ok">Диагностика ходовой</span></div>
     <div class="row"><span class="ok">Замена масла и&nbsp;фильтров</span></div>
-    <div class="row x"><span class="n">Замена тормозных дисков</span><span class="why">ещё походят</span></div>
+    <div class="row x"><span class="n">Замена тормозных колодок</span><span class="why">ещё походят</span></div>
     <div class="row x"><span class="n">Промывка инжектора</span><span class="why">не&nbsp;нужна</span></div>
     <div class="ft">Делаем только то, что нужно машине.</div>
    </div>
@@ -290,7 +298,7 @@ footer{padding:34px 0 120px;color:var(--b);font-size:14px}
    <div><small>Режим работы</small><b>Ежедневно, 10:00–20:00</b></div>
    <div><small>Телефон</small><b><a href="tel:+79164325757" style="text-decoration:none">+7&nbsp;916&nbsp;432-57-57</a></b></div>
   </div>
-  <a class="map" href="https://yandex.ru/maps/org/1375039950/" target="_blank" rel="noopener" aria-label="Открыть Каньон в Яндекс Картах"><img src="img/map.jpg" alt="Карта: ул. Докукина, 16к4с4" loading="lazy"><span class="pin">КАНЬОН</span><span class="btn btn-y go">Построить маршрут в&nbsp;Яндекс Картах</span></a>
+  <a class="map" href="https://yandex.ru/maps/org/1375039950/" target="_blank" rel="noopener" aria-label="Открыть Каньон в Яндекс Картах"><img src="img/map.jpg" alt="Карта: ул. Докукина, 16к4с4" loading="lazy"><span class="pin">КАНЬОН</span><span class="btn btn-y go">Маршрут в&nbsp;Яндекс Картах</span></a>
  </div>
 </div></section>
 
